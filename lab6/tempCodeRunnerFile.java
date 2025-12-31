@@ -1,0 +1,1 @@
+throw new NegativeNumberException("number should be positive");
